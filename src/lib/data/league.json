@@ -107551,7 +107551,9 @@
           "name": "geodude",
           "level": "10",
           "moves": [
-            "tackle"
+            "tackle",
+            "defense-curl",
+            "rock-throw",
           ],
           "abilities": [
             ""
@@ -107561,7 +107563,7 @@
           "name": "onix",
           "level": "12",
           "moves": [
-            "tackle",
+            "constrict",
             "screech",
             "bide",
             "bind"
@@ -107578,11 +107580,26 @@
       "img": "/leaders/frlg-misty",
       "pokemon": [
         {
-          "name": "staryu",
+          "name": "psyduck",
+          "level": "19",
+          "moves": [
+            "scratch",
+            "disable",
+            "confusion",
+            "bubblebeam"
+          ],
+          "abilities": [
+            ""
+          ]
+        },
+           {
+          "name": "goldeen",
           "level": "18",
           "moves": [
-            "tackle",
-            "water-gun"
+            "tail-whip",
+            "supersonic",
+            "horn-attack",
+            "waterfall"
           ],
           "abilities": [
             ""
@@ -107592,9 +107609,8 @@
           "name": "starmie",
           "level": "21",
           "moves": [
-            "tackle",
-            "harden",
-            "water-gun",
+            "confusion",
+            "swift",
             "bubble-beam"
           ],
           "abilities": [
